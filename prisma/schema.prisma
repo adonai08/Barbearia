@@ -44,7 +44,7 @@ model Service {
 }
 
 model Booking {
-  id          String   @id @default(uuid())
+  id          String   @id @default(cuid())
   userId      String
   serviceId   String
   bookingTime DateTime
